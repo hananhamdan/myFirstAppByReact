@@ -15,21 +15,6 @@
      color: white;
  
 }
-.divider {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1rem;
-  margin: 1rem 0;
-  font-size: 2rem;
-}
-
-.line {
-  width: 6rem;
-  height: 4px;
-  border-radius: 2px;
-  background-color: white;
-}
 .subtitle{
         font-size: 1.25rem;
 
