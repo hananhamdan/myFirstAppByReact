@@ -7,10 +7,9 @@
   margin: 1rem 0;
   font-size: 2rem;
 }
-
 .line {
   width: 6rem;
   height: 4px;
   border-radius: 2px;
-  background-color: white;
+  background-color: currentColor;
 }

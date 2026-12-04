@@ -2,6 +2,7 @@ import Divliner from "../hero/Divliner";
 import styles from "./Protofolio.module.css";
 import { FaPlus } from "react-icons/fa";
 
+
 import img1 from "./img1.png";
 import img2 from "./img2.png";
 import img3 from "./img3.png";
